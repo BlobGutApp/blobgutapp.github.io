@@ -1,0 +1,189 @@
+/* Blob — shared styles for the GitHub Pages site.
+   Palette taken from GutBiomeApp/Views/Theme.swift so the site and the app agree:
+     brand      #4AC28B
+     brandDeep  #1F5140
+     canvas     #FAF7F0  (light)  /  #16241D (dark)
+     warmAccent #C67B5C
+   No frameworks, no webfonts, no external requests of any kind. */
+
+:root {
+  --brand: #4ac28b;
+  --brand-deep: #1f5140;
+  --canvas: #faf7f0;
+  --warm: #c67b5c;
+  --ink: #1c2321;
+  --ink-soft: #5a6663;
+  --card: #ffffff;
+  --rule: #e6e0d6;
+  --maxw: 44rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --canvas: #16241d;
+    --ink: #f2efe8;
+    --ink-soft: #a9b5b0;
+    --card: #1d2f27;
+    --rule: #2c433a;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  padding: 0 1.25rem 4rem;
+  background: var(--canvas);
+  color: var(--ink);
+  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.wrap { max-width: var(--maxw); margin: 0 auto; }
+
+/* ---- Header ---------------------------------------------------------- */
+
+header {
+  padding: 3rem 0 1.5rem;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 2rem;
+}
+
+.mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* The blob glyph, drawn in CSS so the page stays request-free. */
+.blob {
+  width: 2.5rem;
+  height: 2.5rem;
+  background: var(--brand-deep);
+  border-radius: 42% 58% 55% 45% / 50% 45% 55% 50%;
+  position: relative;
+  flex: none;
+}
+.blob::before,
+.blob::after {
+  content: "";
+  position: absolute;
+  background: var(--canvas);
+  border-radius: 50%;
+}
+.blob::before { width: 0.55rem; height: 0.55rem; top: 0.75rem; left: 0.7rem; }
+.blob::after  { width: 0.3rem;  height: 0.3rem;  top: 1.35rem; left: 1.5rem; }
+
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 0; letter-spacing: -0.02em; }
+.tagline { color: var(--ink-soft); margin: 0.35rem 0 0; }
+
+/* ---- Type ------------------------------------------------------------ */
+
+h2 {
+  font-size: 1.25rem;
+  margin: 2.5rem 0 0.75rem;
+  letter-spacing: -0.01em;
+}
+h2:first-of-type { margin-top: 1.5rem; }
+
+h3 { font-size: 1.02rem; margin: 1.75rem 0 0.5rem; }
+
+p, li { margin: 0 0 0.9rem; }
+ul { padding-left: 1.35rem; }
+li { margin-bottom: 0.5rem; }
+
+a { color: var(--brand-deep); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+@media (prefers-color-scheme: dark) { a { color: var(--brand); } }
+
+strong { font-weight: 650; }
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.88em;
+  background: color-mix(in srgb, var(--brand) 12%, transparent);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  overflow-wrap: break-word;
+}
+
+/* ---- Callouts -------------------------------------------------------- */
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  padding: 1.1rem 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.card p:last-child, .card ul:last-child { margin-bottom: 0; }
+
+.key {
+  border-left: 3px solid var(--brand);
+  background: color-mix(in srgb, var(--brand) 8%, transparent);
+  border-radius: 0 10px 10px 0;
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.note {
+  border-left: 3px solid var(--warm);
+  background: color-mix(in srgb, var(--warm) 8%, transparent);
+  border-radius: 0 10px 10px 0;
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.updated { color: var(--ink-soft); font-size: 0.92rem; }
+
+/* ---- Tables ---------------------------------------------------------- */
+
+.scroll { overflow-x: auto; margin: 1.25rem 0; }
+
+table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+th, td {
+  text-align: left;
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: top;
+}
+th { font-weight: 650; white-space: nowrap; }
+
+/* ---- Buttons / nav --------------------------------------------------- */
+
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 2rem 0; }
+
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.15rem;
+  border-radius: 999px;
+  background: var(--brand);
+  color: #08251a;
+  font-weight: 600;
+  text-decoration: none;
+}
+.btn.ghost {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--rule);
+}
+
+footer {
+  margin-top: 3.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+footer a { color: inherit; }
+
+/* ---- Small screens --------------------------------------------------- */
+
+@media (max-width: 30rem) {
+  body { font-size: 16px; }
+  h1 { font-size: 1.6rem; }
+  header { padding-top: 2.25rem; }
+}

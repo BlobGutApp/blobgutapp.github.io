@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Blob</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <a class="mark" href="index.html"><span class="blob" aria-hidden="true"></span>
+    <div>
+      <h1>Privacy Policy</h1>
+      <p class="tagline">Blob — Gut Health Tracker</p>
+    </div>
+  </a>
+</header>
+
+<p class="updated">Last updated: 30 July 2026</p>
+
+<div class="key">
+  <p><strong>The short version.</strong> Blob has no accounts and no servers. Your food diary,
+  your check-ins, your profile and your photos are stored on your iPhone and are never sent
+  anywhere. The only thing that leaves your device is the text you type into food search, or a
+  barcode you scan — and only at the moment you search, because Blob has to ask a food database
+  to look it up.</p>
+</div>
+
+<h2>What Blob stores on your device</h2>
+
+<p>All of the following is kept in Blob's own local database on your iPhone. None of it is
+transmitted anywhere, and there is no account to sync it to.</p>
+
+<ul>
+  <li><strong>Your food diary</strong> — the foods you log, how much, which meal, and when.</li>
+  <li><strong>Your daily check-ins</strong> — bowel movement count, stool form, discomfort
+      rating and any symptom tags you choose to add. These fields are optional.</li>
+  <li><strong>Your profile</strong> — anything you enter on the You page: name, date of birth,
+      sex, height, weight, goal weight, activity level, goals, dietary pattern and
+      intolerances. Every one of these is optional.</li>
+  <li><strong>Meal photos</strong> — if you attach one, it is written to Blob's local storage
+      on your device.</li>
+  <li><strong>Your microbe collection and progress</strong>, water intake, and app preferences
+      such as your reminder time.</li>
+</ul>
+
+<p>If you delete Blob from your iPhone, iOS deletes all of it with the app.</p>
+
+<h2>What leaves your device, and when</h2>
+
+<p>Blob is not an offline app. When — and <em>only</em> when — you search for a food by name or
+scan a barcode, Blob sends that one query to a public food database so it can return nutrition
+information. Nothing is sent in the background, on launch, or on a schedule.</p>
+
+<div class="scroll">
+<table>
+  <tr>
+    <th>Who</th>
+    <th>What is sent</th>
+    <th>When</th>
+  </tr>
+  <tr>
+    <td><strong>Open Food Facts</strong><br><code>search.openfoodfacts.org</code><br><code>world.openfoodfacts.org</code></td>
+    <td>The words you typed, <em>or</em> the barcode you scanned. Plus a header identifying the
+        app as “Blob” with a contact email, which Open Food Facts asks apps to provide.</td>
+    <td>Only when you run a food search or scan a barcode.</td>
+  </tr>
+  <tr>
+    <td><strong>USDA FoodData Central</strong><br><code>api.nal.usda.gov</code></td>
+    <td>The words you typed, plus Blob's own API key for that service.</td>
+    <td>Only when a food search needs to fall back to this database.</td>
+  </tr>
+</table>
+</div>
+
+<p>These requests carry <strong>no account, no device identifier and no advertising ID</strong>,
+because Blob does not have any. They are not tied to you or to your other requests by anything
+Blob sends.</p>
+
+<p>To be complete and honest about it: like any request your phone makes to any website, these
+requests reveal your IP address to the service receiving them, and those services keep their own
+logs. That is outside Blob's control. Both are public, non-commercial food databases with their
+own privacy policies:</p>
+
+<ul>
+  <li><a href="https://world.openfoodfacts.org/privacy" rel="noopener">Open Food Facts privacy policy</a></li>
+  <li><a href="https://www.usda.gov/privacy-policy" rel="noopener">USDA privacy policy</a></li>
+</ul>
+
+<h2>Health data</h2>
+
+<div class="key">
+  <p>Your health-related entries — check-ins, weight, and everything else on the You page —
+  <strong>never leave your iPhone</strong>. They are not uploaded, not backed up to any service
+  Blob controls, and not shared with anyone.</p>
+</div>
+
+<p>Blob does <strong>not</strong> connect to Apple Health. It does not read from or write to
+HealthKit, and it holds no HealthKit entitlement.</p>
+
+<h2>Camera and photos</h2>
+
+<p>Blob asks for camera access for two things: scanning a product barcode, and taking a photo of
+a meal to attach to a diary entry. Barcode scanning reads the code on the device and does not
+store or transmit an image. Meal photos are saved into Blob's local storage on your iPhone and
+are <strong>never uploaded</strong>. You can remove a photo at any time from the entry it is
+attached to.</p>
+
+<p>You can refuse or revoke camera access in iOS Settings. Blob still works — barcodes can be
+typed in by hand.</p>
+
+<h2>Notifications</h2>
+
+<p>The daily reminder is optional and off until you turn it on. It is scheduled locally by iOS
+on your device; nothing is sent to a server, and there are no push notifications. The reminder's
+text is the same for everyone and contains none of your information.</p>
+
+<h2>What Blob does not do</h2>
+
+<ul>
+  <li><strong>No analytics.</strong> No usage tracking, no event logging, no session recording.</li>
+  <li><strong>No crash reporting.</strong> No third-party crash or performance SDK.</li>
+  <li><strong>No advertising</strong>, and no advertising identifier.</li>
+  <li><strong>No tracking</strong> across apps, websites or companies.</li>
+  <li><strong>No third-party SDKs at all.</strong> Blob has no external code dependencies.</li>
+  <li><strong>No accounts, no sign-in, no cloud sync.</strong></li>
+  <li><strong>Nothing is sold or shared</strong> with data brokers, advertisers or anyone else.</li>
+</ul>
+
+<h2>Your data, and how to remove it</h2>
+
+<p>Blob has a <strong>Privacy &amp; data</strong> screen under the You tab. Being straight with
+you about exactly what it does today:</p>
+
+<ul>
+  <li><strong>Export</strong> produces a plain-text summary of your <em>profile</em> — name, age,
+      sex, height, weight, goal and your calorie and macro targets — which you can share
+      wherever you like via the iOS share sheet. It does <em>not</em> yet export your food diary
+      or check-in history. A fuller export is planned.</li>
+  <li><strong>Delete</strong> clears your <em>profile</em> back to empty. It does <em>not</em>
+      currently erase your food diary or your check-in history.</li>
+</ul>
+
+<div class="note">
+  <p><strong>To remove everything, delete the app.</strong> Because Blob stores all of your data
+  locally and has no servers, deleting Blob from your iPhone permanently removes every food
+  entry, check-in, photo, profile field and unlocked microbe. There is no copy anywhere else for
+  us to delete, and no request you need to send us.</p>
+</div>
+
+<h2>Children</h2>
+
+<p>Blob is not directed at children and is not designed for use by children under 13. It does
+not knowingly collect information from anyone, of any age, beyond the food-search queries
+described above.</p>
+
+<h2>Not medical advice</h2>
+
+<p>Blob is a wellness and habit-tracking app. Its food scores and biome visuals are
+motivational heuristics, not clinical measurements, and nothing in the app diagnoses, treats or
+prevents any condition. Please talk to a healthcare professional about any health concern.</p>
+
+<h2>Changes to this policy</h2>
+
+<p>If Blob ever starts handling data differently, this page will be updated before that version
+ships, and the date at the top will change. Because the app's privacy behaviour is enforced by
+its own test suite, a change here means a change in the code, and vice versa.</p>
+
+<h2>Contact</h2>
+
+<p>Questions about privacy, or anything else:
+<a href="mailto:blobgutapp@gmail.com">blobgutapp@gmail.com</a></p>
+
+<footer>
+  <p><a href="index.html">Blob</a> · <a href="support.html">Support</a> ·
+  <a href="mailto:blobgutapp@gmail.com">Contact</a></p>
+</footer>
+
+</div>
+</body>
+</html>
